@@ -96,6 +96,7 @@ Unordered List
 </ul>
 
 📘 8. HTML Tables
+📘 1️⃣ Basic Table Structure
 <table border="1">
     <tr>
         <th>Name</th>
@@ -105,11 +106,153 @@ Unordered List
         <td>John</td>
         <td>20</td>
     </tr>
+</table>
+
+📘 2️⃣ Complete Table Structure (Professional Way)
+<table border="1">
+
+    <caption>Student Information</caption>
+
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>John</td>
+            <td>20</td>
+            <td>New York</td>
+        </tr>
+        <tr>
+            <td>Mary</td>
+            <td>22</td>
+            <td>London</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="3">Total Students: 2</td>
+        </tr>
+    </tfoot>
+
+</table>
+
+📘 3️⃣ Explanation of All Table Tags
+Tag	Meaning
+<table>	Creates table
+<caption>	Table title
+<thead>	Table header section
+<tbody>	Table body section
+<tfoot>	Table footer section
+<tr>	Table row
+<th>	Table heading cell
+<td>	Table data cell
+📘 4️⃣ colspan (Merge Columns)
+<table border="1">
     <tr>
-        <td>Mary</td>
-        <td>22</td>
+        <th>Name</th>
+        <th colspan="2">Marks</th>
+    </tr>
+    <tr>
+        <td>John</td>
+        <td>Math</td>
+        <td>90</td>
     </tr>
 </table>
+
+
+👉 colspan="2" merges 2 columns.
+
+📘 5️⃣ rowspan (Merge Rows)
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Subject</th>
+    </tr>
+    <tr>
+        <td rowspan="2">John</td>
+        <td>Math</td>
+    </tr>
+    <tr>
+        <td>Science</td>
+    </tr>
+</table>
+
+
+👉 rowspan="2" merges 2 rows.
+
+📘 6️⃣ Full Example Using All Table Tags
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complete Table Example</title>
+</head>
+<body>
+
+<table border="1">
+
+    <caption>School Result Table</caption>
+
+    <thead>
+        <tr>
+            <th rowspan="2">Name</th>
+            <th colspan="2">Marks</th>
+        </tr>
+        <tr>
+            <th>Math</th>
+            <th>Science</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>John</td>
+            <td>90</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Mary</td>
+            <td>88</td>
+            <td>92</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="3">End of Report</td>
+        </tr>
+    </tfoot>
+
+</table>
+
+</body>
+</html>
+
+🎯 Important Teaching Notes
+🔹 thead
+
+Used for table headings (good for structure and readability)
+
+🔹 tbody
+
+Main data area
+
+🔹 tfoot
+
+Summary or totals
+
+🔹 caption
+
+Title of table (very important for accessibility)
+
+
+
+
 
 📘 9. HTML Forms
 <form>
